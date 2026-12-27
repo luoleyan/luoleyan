@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220" role="img" aria-label="Hi there, I'm luoleyan">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55" />
+    </linearGradient>
+    <filter id="text-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#4c1d95" flood-opacity="0.35" />
+    </filter>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="1200" height="220" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .wave-back {
+      animation: drift 14s linear infinite;
+    }
+    .wave-front {
+      animation: drift-reverse 10s linear infinite;
+    }
+    .star-1 { animation: twinkle 2.8s ease-in-out infinite; }
+    .star-2 { animation: twinkle 3.6s ease-in-out infinite 0.9s; }
+    .star-3 { animation: twinkle 3.1s ease-in-out infinite 1.7s; }
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      fill: #ffffff;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      fill: #fdf4ff;
+      letter-spacing: 1px;
+      opacity: 0.94;
+    }
+    @keyframes drift {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes drift-reverse {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.85); }
+      50% { opacity: 0.95; transform: scale(1.1); }
+    }
+  </style>
+
+  <g clip-path="url(#rounded)">
+    <!-- 主背景波浪 -->
+    <path fill="url(#bg-grad)" d="M0,0 L1200,0 L1200,155 Q900,210 600,165 T0,170 Z" />
+
+    <!-- 动态柔波层 1 -->
+    <g class="wave-back" opacity="0.45">
+      <path fill="url(#wave-grad-1)" d="M0,150 Q150,195 300,155 T600,150 T900,155 T1200,150 T1500,155 T1800,150 L1800,0 L0,0 Z" />
+    </g>
+
+    <!-- 动态柔波层 2 -->
+    <g class="wave-front" opacity="0.28">
+      <path fill="#ffffff" d="M0,165 Q150,130 300,168 T600,165 T900,168 T1200,165 T1500,168 T1800,165 L1800,220 L0,220 Z" />
+    </g>
+
+    <!-- 闪烁星光点缀 -->
+    <g fill="#ffffff">
+      <path class="star-1" style="transform-origin: 140px 52px;" d="M140 40 L143 49 L152 52 L143 55 L140 64 L137 55 L128 52 L137 49 Z" />
+      <path class="star-2" style="transform-origin: 1055px 48px;" d="M1055 37 L1058 45 L1066 48 L1058 51 L1055 59 L1052 51 L1044 48 L1052 45 Z" />
+      <path class="star-3" style="transform-origin: 245px 128px;" d="M245 121 L247 126 L252 128 L247 130 L245 135 L243 130 L238 128 L243 126 Z" />
+      <path class="star-1" style="transform-origin: 965px 122px;" d="M965 115 L967 120 L972 122 L967 124 L965 129 L963 124 L958 122 L963 120 Z" />
+      <circle class="star-2" style="transform-origin: 90px 108px;" cx="90" cy="108" r="3" />
+      <circle class="star-3" style="transform-origin: 1110px 104px;" cx="1110" cy="104" r="3.5" />
+      <circle class="star-1" style="transform-origin: 340px 42px;" cx="340" cy="42" r="2.5" />
+      <circle class="star-2" style="transform-origin: 870px 38px;" cx="870" cy="38" r="2.5" />
+    </g>
+
+    <!-- 主副标题 -->
+    <text x="600" y="96" text-anchor="middle" class="title" filter="url(#text-glow)">Hi there, I'm luoleyan</text>
+    <text x="600" y="136" text-anchor="middle" class="subtitle">Frontend &amp; Full-Stack Developer  ·  Wuhan, China</text>
+  </g>
+</svg>
