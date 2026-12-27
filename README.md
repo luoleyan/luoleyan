@@ -1,6 +1,6 @@
 <!-- 顶部粉紫渐变波浪 Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:c084fc,100:818cf8&height=200&section=header&text=Hi%20there,%20I'm%20luoleyan&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Developer%20%7C%20Wuhan%2C%20China&descAlignY=62&descSize=16&animation=twinkling" alt="Header Banner" />
+  <img width="100%" src="./assets/header.svg" alt="Header Banner" />
 </p>
 
 <!-- 动态打字机标语 -->
@@ -72,5 +72,5 @@
 
 <!-- 底部粉紫波浪收尾 -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:818cf8,50:c084fc,100:f472b6&height=100&section=footer" alt="Footer Banner" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer Banner" />
 </p>
