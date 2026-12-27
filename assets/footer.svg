@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="100%" height="100" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <clipPath id="footer-rounded">
+      <rect x="0" y="0" width="1200" height="100" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .wave-1 { animation: drift 12s linear infinite; }
+    .wave-2 { animation: drift-rev 9s linear infinite; }
+    @keyframes drift {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes drift-rev {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0); }
+    }
+  </style>
+
+  <g clip-path="url(#footer-rounded)">
+    <g class="wave-1" opacity="0.45">
+      <path fill="url(#footer-grad)" d="M0,45 Q150,10 300,45 T600,45 T900,45 T1200,45 T1500,45 T1800,45 L1800,100 L0,100 Z" />
+    </g>
+    <g class="wave-2" opacity="0.85">
+      <path fill="url(#footer-grad)" d="M0,58 Q150,88 300,55 T600,58 T900,55 T1200,58 T1500,55 T1800,58 L1800,100 L0,100 Z" />
+    </g>
+  </g>
+</svg>
